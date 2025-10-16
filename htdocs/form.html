@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Application Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5f8;
+            margin: 40px;
+        }
+        form {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: auto;
+        }
+        fieldset {
+            border: 1px solid #f3b6c4;
+            margin-bottom: 15px;
+            padding: 15px;
+        }
+        legend {
+            font-weight: bold;
+            color: #e36d98;
+        }
+        label {
+            display: inline-block;
+            width: 130px;
+            margin-bottom: 8px;
+        }
+        input, select, textarea {
+            width: calc(100% - 150px);
+            padding: 8px;
+            border: 1px solid #f3b6c4;
+            border-radius: 4px;
+        }
+        input[type="radio"] {
+            width: auto;
+        }
+        input[type="submit"], input[type="reset"] {
+            width: 48%;
+            background-color: #e36d98;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        input[type="reset"] {
+            background-color: #c4a2ab;
+        }
+        input[type="submit"]:hover {
+            background-color: #cc5c88;
+        }
+        input[type="reset"]:hover {
+            background-color: #a48894;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #b56b85;
+        }
+    </style>
+</head>
+<body>
+    <form method="post" action="apply-now.php">
+        <input name="subject" type="hidden" value="Class" />
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="degree">Degree</label>
+            <select name="degree" id="degree">
+                <option value="BA">Bachelor of Art</option>
+                <option value="BS">Bachelor of Science</option>
+                <option value="MBA" selected="selected">Master of Business Administration</option>
+            </select><br><br>
+
+            <label for="studentid">Student ID</label>
+            <input type="password" name="studentid" id="studentid" />
+        </fieldset>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="fname">First Name</label>
+            <input type="text" name="fname" id="fname" required /><br><br>
+
+            <label for="lname">Last Name</label>
+            <input type="text" name="lname" id="lname" required /><br><br>
+
+            <label>Gender</label>
+            <input name="gender" type="radio" id="gm" value="Male" required />
+            <label for="gm">Male</label>
+            <input name="gender" type="radio" id="gf" value="Female" />
+            <label for="gf">Female</label><br><br>
+
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required /><br><br>
+
+            <textarea name="terms" cols="30" rows="4" readonly="readonly">
+TERMS AND CONDITIONS: 
+By submitting this form you agree to provide accurate information for academic use.
+            </textarea>
+        </fieldset>
+
+        <p>
+            <input type="submit" name="submit" value="Send Form" />
+            <input type="reset" value="Clear Form" />
+        </p>
+    </form>
+
+    <footer>
+        Created by Najla Salem Al-Zahrani – 446005436
+    </footer>
+</body>
+</html>
